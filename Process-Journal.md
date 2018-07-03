@@ -1,0 +1,51 @@
+# Tuesday, 3 July 2018, 12:22PM
+
+I'm on a plane from Montréal to LA right now, en route to Hawai‘i. I started writing in my notebook but given that this is, I think, a text-only project it doesn't make a lot of sense? Or at least that's what I felt at the time. Here are a couple of notes, then, while I'm thinking about it.
+
+- A text only game where you act by speaking your action.
+- The research question/idea here is that I want to make something violent and confronting in a way that might actually register with a player. Could call it a spiritual successor to A Series of Gunshots obviously. But in this case I want to try having it register because you are _saying what you do out loud_, I think tonally probably in language that is fairly neutral, more about reporting what you do and I think reporting what happens, speaking that too.
+- By turning that speaking of the text into the underlying 'mechanic' of the game the player can't avoid it and even _wants_ to speak these texts aloud, but then hopefully also can't avoid the grossness of the violence being both enacted and depicted  by them? It's like telling a story where you're a horrible person and acting it out, but also actually 'doing it', making the decisions, and so on.
+- There need to be _choices_ you're making to pull it closer to a standard FPS kind of situation, whether they're just tactical/spatial or whether they're part of a narrative I don't know?
+- Does it need further game-ish levels to have people actually work through it? Time limits? Do I run a risk of getting into voice recognition hell if I do that?
+- Seems important that any narrative framing adheres to the flimsy shit that most FPSes do? Or will that still work out such that people don't give a shit? If I make it something more obviously problematic (e.g. not war but something like shooting criminals?) will the problematic nature of that violence manage to bite _me_ in the ass when I'm trying to bite _it_ in the ass? Like an ouroboros of ass-biting?
+- If it has more game-like mechanics people will get more into it and probably that's not what I want? As with A Series of Gunshots, it seems like a key thing the voice controls would do is provide _both_ distance (it's text, it isn't real-time) and closeness (it's your voice, it's in the first person, it can be very specific).
+- So is this thing like, a Twine that you navigate by voice and that's about it? In which case I can very obviously prototype in twine to move a bit faster?
+- Or is this thing, like, an actual game with an underlying model of enemies and things happening in the space (albeit turn-based I suppose, or tick based or some kind)?
+- There are merits to both those approaches? The Twine approach is blatantly appealing because it's easy and I can visualise how I'd get the code done (just JSON or whatever for the data of the game + annyang = the game), so the main challenge involved would be working out the UI, which bits you speak, how you make choices, and the writing of the texts themselves...
+- The 'real game' approach is interesting because it more accurately replicates the kind of system I'm trying to comment on/deal with, it wouldn't be a canned story, it would have 'replay value' which is intriguing in itself... that idea of sort of playing into the existing ecosystem/tropes of the genre seem like they could be interesting. But I risk it becoming too fun or too distancing because it uses those same techniques? It would need procedural text generating business in order to be replayable... you'd have a set of characters in a space, they would move around, there would be rules around them killing you or you killing them... it would actually be pretty interesting, but maybe overkill for what I'm trying to do with the underlying idea? I'm not trying to make an interesting game on that front.
+- So perhaps part of an answer here is that it _would_ be interesting to make some kind of text-only Twine-ish action game or sport game? (Kicker 2?) Maybe even with voice-to-text. BUT in this specific instance what I need is probably more like a canned (but still multipath) Twine that brings you into that situation. And the multipath thing gives you some replay in there anyway, so it's not like it'd be linear (which would be unacceptable).
+- It definitely occurs to me that Counter-Strike could be quite a good model for this. It's well known, you could even frame it in dust or dust2 or something and make those elements kind of apparent as well (I could do some writing for the podcast that focuses around, say, the maps to get some practice in). This would mean having a team which is interesting too. There are clear and interesting branches to do with spaces as well which is interesting, choosing who to follow. I think you should clearly be a 'good guy' right? Should you? Will I run into a too powerful narrative of righteousness?
+- On the other hand, it's still pretty gross isn't it? And the point isn't that VIOLENCE is gross (though, I mean, hey) but rather than VIDEOGAME VIOLENCE is gross, that the justifying narrative is also gross, that the actions you commonly take in a videogame, recontextualised to your voice, are horrible and not good things to be doing with yourself?
+- I mean, that's all sounding pretty self-righteous and I'll have to watch my goddamn tone and so on, but I think that's an important distinction just in terms of layers of narrative and intent.
+- If I wanted epic extra work I could have the first choice be to say "I am a terrorist" or "I am a counter-terrorist".
+- Maybe there's a niceness in here to having the choice, then you speak it, then the follow-on text fills in? There are definite UI businesses to think through here, not just text.
+- I'm concerned that with something like Counter-Strike or similar there's such a mechanicsiness at so many levels (switching weapons, jumping, buying weapons, crouching, sprinting, walking) and so on... there are so many things you expect to be able to do, I suppose, _at any time_, which doesn't fit so well? But I think moments of design-worry like this are where I need to step back and say: this is a Twine. It's not THE GAME ITSELF, it's the reporting of the game with agency.
+
+Titles?
+
+- First Person Shooter (hell on search engines)
+- Shooting in the First Person (kind of a mouthful)
+- Should it even be named after its supposed 'genre' or something more general?
+- "I shoot him in the face"
+
+Basic mechanics
+
+- I mean, as above, the base level structure is
+  - Game presents you with a choice OR perhaps some kind of internal Twine expansion thing too, which I like (looking at some detail)
+  - You speak your choice ("the pool of blood", "I switch to my sidearm")
+  - New text arrives, possibly that you then also have to speak, and which is then complemented with further text? So like "I shoot the man on the left" goes to a new page which leads with text you speak "He goes down in the a heap, blood leaking from his face." and then further text fills in further details and context?
+
+- Looking at that structure I suppose you (the player) narrative your precise action plus its IMMEDIATE consequences and the game then adds on further consequences/context that lead to your next decision.
+
+First steps
+
+- Seems like I need to decide on the narrative frame (Counter-Strike in the early lead)
+- Need to decide on basic structure of a page or pages of the text (decision, extra narrated text, context, other forms of decision that are less decisive, questions of state and state tracking, how bushy is the tree?)
+- Then I need to jump into Twine and start modeling out a simple scenario from the game (an encounter with a terrorist at the double doors, say)
+- Then once modeled I build it in jQuery with annyang! and see how it feels as an experience and make adjustments as needed
+- Then I write the whole thing presumably
+- Win an Oscar and a Grammy and a Tony and the other one... an Emmy.
+- Nobel not long after that
+- I die without regrets at a ripe old age
+
+1500 words of process writting on a plane. Suck it. Suck it.
