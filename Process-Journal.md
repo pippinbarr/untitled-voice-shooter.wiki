@@ -33,9 +33,9 @@ Basic mechanics
 - I mean, as above, the base level structure is
   - Game presents you with a choice OR perhaps some kind of internal Twine expansion thing too, which I like (looking at some detail)
   - You speak your choice ("the pool of blood", "I switch to my sidearm")
-  - New text arrives, possibly that you then also have to speak, and which is then complemented with further text? So like "I shoot the man on the left" goes to a new page which leads with text you speak "He goes down in the a heap, blood leaking from his face." and then further text fills in further details and context?
+  - New text arrives, possibly that you then also have to speak, and which is then complemented with further text? So like "I shoot the man on the left" goes to a new page which leads with text you speak "He goes down in a heap, blood leaking from his face." and then further text fills in further details and context?
 
-- Looking at that structure I suppose you (the player) narrative your precise action plus its IMMEDIATE consequences and the game then adds on further consequences/context that lead to your next decision.
+- Looking at that structure I suppose you (the player) narrate your precise action plus its IMMEDIATE consequences and the game then adds on further consequences/context that lead to your next decision.
 
 First steps
 
@@ -48,4 +48,32 @@ First steps
 - Nobel not long after that
 - I die without regrets at a ripe old age
 
-1500 words of process writting on a plane. Suck it. Suck it.
+1500 words of process writing on a plane. Suck it. Suck it.
+
+---
+
+# Tuesday, 14 August 2018, 11:01AM
+
+I'm clambering back in the saddle after four weeks in Hawai‘i helping to run the SKINS 6.0 workshop and then another part of a week in Malmö where I gave a talk about MDMA (the design documentation method obviously) at FDG 2018. Meta.
+
+I had a couple of other ideas for games while I was travelling, but I'm kind of assuming that the voice shooter is the right game to carry on with right now.
+
+Rereading the first entry right now, I've already done quite a substantial amount of the up front thinking for this thing. Reading it makes me think I need to create my [[Research Statement]] page right about now so that I can start tracking what I think this project is about in a separate space.
+
+It seems like the big thing to do right now is to model a basic unit of meaning in the game and then build that in a Twine as discussed above. I guess that'll mean having a separate prototypes folder in the repo where I can put things that aren't the final codebase of the game separately from it. Twine does make a lot of sense since I think it has a huge amount of the features I want from this, with the exception of being able to choose options with voice instead of the mouse.
+
+It's plausible I could mod Twine with a plugin of some kind to just integrate annyang per page... it would need to scan the page for links/commands, add them to annyang, trigger the click, and so on. A per-page processing thing I suppose. Wonder how hard that would actually be...?
+
+But the outcome would be Twine code that would confuse the shit out of me to work with and I'd be fighting a whole bunch of aesthetic stuff I don't think I want to fight in terms of Twine's CSS. I think this project is simple enough to just proceed with my own primitive abilities...
+
+But that said it could be worth, at some point, investigating writing that plugin for Twine because I feel like it might be of use to people other than me. I see there is such a thing for Alexa already, but who has an Alexa? Not me. Well TAG does, but who else has one? Millions I suppose, but whatchagonnado? Is Amazon going to be into a violent first person experience on that hardware? No sir.
+
+Okay ANYWAY.
+
+To do:
+- Write a first [[Research Statement]]
+- Write a sketchy example of a sequence of screens that could be Twined. For now just write them in here in another entry.
+
+I note that I have tacitly, at least for now, decided to use CS:GO on dust2 as my framing.
+
+---
