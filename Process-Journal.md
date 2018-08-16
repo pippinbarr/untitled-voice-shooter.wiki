@@ -77,3 +77,83 @@ To do:
 I note that I have tacitly, at least for now, decided to use CS:GO on dust2 as my framing.
 
 ---
+
+# Thursday, 16 August 2018, 7:16AM
+
+As I sat down to write a Twine example I ran into a couple of things
+
+- Fear of bad writing and the blank page, a classic
+- Spinning on questions around how the game will be implemented - notably the question of whether a 'passage' represents a place or a beat in time, two very different things
+
+A beat in time would be more Twine-y and more straightforwardly amenable to 'just' telling a branching story. A place would be more in line with some level of simulation underneath the game.
+
+As I've already discussed (but clearly am going to have to return to a couple of times to figure out), having a simulation layer underneath the game might be a bit of overkill. It's not straightforwardly related to the task a hand (getting people to say they're doing things), it'll take a fair bit of code and, most centrally, some language generation stuff that's reactive to situations. It might also open the door to a feeling of complaint/annoyance that it doesn't simulate _more_ than it does.
+
+The problem with the more standard narrative approach is probably mostly that it's something I don't have much practice with... words are hard won, narrative structure and thinking about branching are hard won.
+
+There's also the factor, I think, of 'emulating' a real-time game that does simulate in a link-based static hypertext. There's an awkwardness of translation there that runs very deep and at some level feels like it's 'wrong' to do it? Which is interesting. I also hadn't really thought about this as another form of _translation_ until now, so that's a helpful insight.
+
+## What if simulation?
+
+Just as a what if to clear my mind of it, what would the simulation version have?
+
+- You could avoid weapon switching by making it the first round of the game and so only pistol (and technically knife)
+- You'd have to be able to navigate space at some level of granularity (could be at the level of doorways and spaces, could be at the level of taking cover)
+- You'd have to be able to shoot at enemies and have resulting hits/misses (this is where the key descriptive stuff would have to come in and would have to be generated)
+- Might need to track ammo, but maybe not, could be abstracted away
+- You'd potentially need to be able to be shot yourself, which would introduce radically different dynamics to the game, the ability to die which would end the game.
+- You'd need to be able to track other agents through the space, both teammates and terrorists - each link selection they would also select spaces to move into. This could potentially be a canned sequence though now I think about it? They would all just go along particular paths, ideally in such a way as you would not share the space with your team? No that wouldn't be plausible.
+
+Problems/unnaturalnesses
+- The movement dynamics would always be a poor fit - movement in a game like CS is creative and reactive, using the available space, can't be dumbed down into just entering a room and shooting someone
+- Space could lead to just not being able to FIND the enemy, just like in the real thing, which could be pretty lame and anticlimactic.
+- Obviously this would be hard to do
+
+## What if narrative?
+
+The counter-point is a canned narrative structure you follow through with your voice, exploring the environment (by looking at things Twine style, perhaps even performing canned actions like taking cover?).
+
+Could arrange the whole thing by spaces, and different spaces would be assigned enemies in them who are just always there, always running in from some door (or some random door that isn't the one you came in through). Or there could be the minimal kind of "instance" chance of an enemy come into any space while you're there.
+
+Perhaps your team has already run off and are actually all dead in some location? That explains them not being active in the game. Maybe four of them are dead, two terrorists are already dead, and you have three to kill yourself.
+
+- Bomb never gets planted?
+- How to deal with a potential sidelining of the violent language if you're exploring space and not encountering people? Well, we can force encounters if we use the "instancing system" above... and it can get more and more likely. The game could be quite short, just you move through a couple of spaces at most, then hit enemies in each remaining and kill them.
+
+- Can you be killed or does the enemy miss?
+- Do you ever miss? No I don't think so, but it's plausible you could hit and wound rather than kill in one shot... but could also compress multiple shots into one action that kills. If every time you attacked you killed it would be kind of helpful in terms of not complicating the model of what should happen next.
+
+## More general
+
+Don't forget this is an experiment not the next most amazing game anyone ever made. Don't fall too in love with how you think it could work/be, focus on the idea you're exploring and just explore it.
+
+## Some brass tacks
+
+I think the instancing mode is a nice compromise in terms of mapping out how the game can be a little bit dynamic without being too dynamic.
+
+Therefore:
+- the passages in the hypertext would be places you would move between, plausibly reflective of the designated CS spaces if I wanted to be cute and insider-y
+- default actions in a space are
+  - _move_: take one of its exits (a door, a ramp, some stairs, etc. to move to a new space)
+  - _shoot_: if there's an enemy you can always attack them (knife?) and kill them (for now let's assume you always kill)
+  - _examine?_: maybe you can examine certain things more closely (corpses would be an obvious one, maybe some other details for fun? or will that distract?)
+  - _take cover?_: kind of pointless and seems like it creates way more work? but could have more of a sense of agency. Big question: how much does agency even matter?
+- in any given place there's a chance of a terrorist being there or arriving there (same thing with different description), which activates the ability to shoot that terrorist (though you can also leave). First approximation it's just a random chance that becomes more likely over time so that you eventually definitely see them all (and kill them all unless you choose to run away - maybe they have super high chance to follow). (I think the terrorists should be 'individuals' so that there's some attention paid to who you're killing visually, not just a symbol of terrorist.)
+- The bomb is never planted? They just never get around to it? Maybe the bomb is on the ground in that initial firefight and the terrorists just don't pick it up?
+- Should be possible for a terrorist to arrive while you're in a scene (e.g. if you're there and you examine something - if that's a thing - then in that moment a terrorist could arrive and you could shoot them etc.)
+- I guess you should have access to the various exits even when you're looking at something else? And you should be able to look back at the scene? Already getting complex by allowing you to examine things... could use text expansion instead of a new scene?
+
+OKAY. Well I think we clarified a few things with this which is good. The whole game is pretty prototypeable in Twine other than the dynamic elements of instancing terrorists, so I should be able to try this 'feel' out without risking a whole lot of dev time.
+
+So the next task is, I think, to write the story up to the first terrorist instance?
+
+(It occurs to me, just briefly, that this could bear some relationship/reference to something like Brawl in Cellblock 99 or even Bone Tomahawk... the idea of violence as slowed and more inevitable. In fact that kind of weird magical inevitability could be a tone and rationale for you never missing and the terrorists always missing... you're just a destructive force... which fits the experience I'm interested in.)
+
+(Could someone make the argument that the consequentiality/nature of the violence is diminished when you yourself are not under threat from anything? Should it feel like you are? If you can be killed, what does that mean for me? I guess it would actually be okay... sometimes you take a hit, maybe very occasionally you miss? That doesn't seem terrible.)
+
+Okay so let's say for now that you can also dynamically _die_ as well.
+
+A lot of words as always, but I think we got somewhere with this. I don't think it was just Twine avoidance.
+
+To do:
+- Wait, maybe the only to do here is to start my [[Task List]].
