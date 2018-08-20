@@ -157,3 +157,21 @@ A lot of words as always, but I think we got somewhere with this. I don't think 
 
 To do:
 - Wait, maybe the only to do here is to start my [[Task List]].
+
+---
+
+# Monday, 20 August 2018, 7:27AM
+
+I'm in the process of trying to write that Twine and noticed:
+
+- Twine (to me) feels like it leans toward the second person, so I immediately started the first passage with "You...". I guess that somehow comes from the CYOA roots or something? Or just the Twines I've played all tend to do that? At any rate, I was doing it without thinking, but in fact when I do think about it I feel like that's maybe not good for this game? If the idea is to lean toward neutrality and factuality then "you" is problematic because it invites suggesting more than just facts to the player, more about perception and affect and so on. It's also tricky (perhaps) when I treat each passage as a space? "You" might experience different spaces differently depending on what has happened, where you're going. So all told I'd like to find a way to write the space in pure description.
+
+- In an act of mild busywork I was rearranging the passages in the visual map of the story and realised it's probably possible to actually position them realistically in terms of the actual map which is a nice thing to think about.
+
+- While writing the various areas it's more apparent that it's not _so_ hard to write them if only because you don't want vast amounts of description. I like the fact that the descriptions can stay identical in the same way the places themselves stay identical in the game (nothing moves or changes ever right?). It's tempting to therefore reproduce every specified location in CS:GO. However, I wonder whether the projects starts to move too far toward a) a tribute to CS:GO which starts to get kind of winky in the wrong way, and b) requiring/seeming to need more dynamic elements that CS:GO has like, say, weapon switching and player death and so on, which could easily be distractions from what I think this is about.
+
+- Was worried about how the game is kind of ballooning away from the core interaction of reading out a description of what you do to someone else, but while I've been writing I think that maybe the delay on that is not such a terrible thing. You get used to the idea of describing your actions for innocuous movement through space, and then end up having to use that same "action" of speech to describe (hopefully) terrible things.
+
+- As I write this I wonder how hard a more dynamic version of the game would be? I think random instancing still makes 100% sense because I don't think you'd be able to tell from the outside what is going on with an "AI" (and you could even have terrorists occasionally randomly leave an area for example, and then just not be there when you follow). The potential risk of course is that if I turn it into a situation where the player can die and so on, then does it detune the violence of their actions? In a sense it's a better test of this though - my argument isn't about creating a restricted vision of the game so much as recontextualising the mechanics into speech? In which case I "should" do the more dynamic thing? Which I believe I can (I believe in me). So I'll contemplate that.
+
+For now, I've written the prototype up to the first terrorist encounter and have run into plenty of things to think about, so I very good hour of work has been done on this I think. I'm committing the Twine itself to the root of the repo while I work on this so it's playable as part of the build.
