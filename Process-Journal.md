@@ -174,4 +174,20 @@ I'm in the process of trying to write that Twine and noticed:
 
 - As I write this I wonder how hard a more dynamic version of the game would be? I think random instancing still makes 100% sense because I don't think you'd be able to tell from the outside what is going on with an "AI" (and you could even have terrorists occasionally randomly leave an area for example, and then just not be there when you follow). The potential risk of course is that if I turn it into a situation where the player can die and so on, then does it detune the violence of their actions? In a sense it's a better test of this though - my argument isn't about creating a restricted vision of the game so much as recontextualising the mechanics into speech? In which case I "should" do the more dynamic thing? Which I believe I can (I believe in me). So I'll contemplate that.
 
-For now, I've written the prototype up to the first terrorist encounter and have run into plenty of things to think about, so I very good hour of work has been done on this I think. I'm committing the Twine itself to the root of the repo while I work on this so it's playable as part of the build.
+For now, I've written the prototype up to the first terrorist encounter and have run into plenty of things to think about, so a very good hour of work has been done on this I think. I'm committing the Twine itself to the root of the repo while I work on this so it's playable as part of the build.
+
+---
+
+# Monday, 20 August 2018, 17:34PM
+
+In some more time today I managed to script a version of the terrorist encounter based on link-reveal hooks in Twine with the idea being that you kind of speak the entire encounter, line by line. There might be something powerful to it, a kind of slam poetry of killing?
+
+There's a really obvious thing to do, which is to test the material I have by doing a read-through of playing, but I'm not in the head space to do it right now - that's on the cards for tomorrow.
+
+Implementing the basic killing of the terrorist immediately pointed out that you then have to update the scene you killed the terrorist in to include his body. When these things become dynamic I have to think about what to do about the idea of multiple terrorists spawning in one location and being killed.
+
+An obvious solution to that is that each place has a _canned_ terrorist encounter (possibly with randomised elements with tracery-like writing) which can be triggered. This would mean only one terrorist body per scene, which might seem a little weird since terrorists often come in bunches in the game, given they're working together? Should each scene have a two-terrorist and a one-terrorist sequence? It seems really convoluted and irritating to do it that way. The alternative is to be much more dynamic with encounters and to save much more into state variables (like actual description texts for example) when you actually kill a terrorist. And then have the passage involving a terrorist being present being kind of a separate generation thing? (But there's a weird place specific-ness to the action itself that might make this difficult... where you are changes the way you might kill a terrorist?)
+
+There are still questions about how to do this, and that's something to keep in mind on my next pass at the Twine. How are these instantiations of combat actually going to function given that you need to then maintain state for the terrorist(s) killed in a location, potentially including the idea they might be shot near a specific entrance they came in from? (Need to think, even, about line of sight and the idea that a terrorist can't just be standing there when you approach from a place that has visibility to that next location... they could only be entering? Or is that getting way too involved?)
+
+Anyway, I think this has jumped a long way today with the Twine. Go prototyping, go.

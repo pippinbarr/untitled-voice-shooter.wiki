@@ -2,7 +2,10 @@
 
 - ~~Write skeleton scenes about three spaces deep in either direction from CT spawn~~
 - ~~Write skeleton CT bodies into deepest space (maybe Bombsite B? We'll see.) (Consider making this dynamic in future iteration.)~~
-- Hard-code skeleton terrorist encounter into a space, maybe complete with random numbers for missing and dying, hitting and winning
-- Add descriptive expansions to two corpses (T and CT)
-- Language pass to figure out agency and "I statements" etc.
-- Language pass to get some feeling into it? (Not sure this is wise?)
+- ~~Hard-code skeleton terrorist encounter into a space, maybe complete with random numbers for missing and dying, hitting and winning~~ (Currently just with a deterministic kill of the terrorist.)
+- ~~Add descriptive expansions to two corpses (T and CT)~~ (Currently just the terrorist corpse)
+- ~~Language pass to figure out agency and "I statements" etc.~~ (Think this is mostly in place, writing the thing helped a lot here.)
+- ~~Language pass to get some feeling into it?~~ (Not sure this is wise?)
+
+- Do a performance to get a sense of what the feeling of play might actually be
+- Language and interaction pass based on performance
