@@ -7,5 +7,7 @@
 - ~~Language pass to figure out agency and "I statements" etc.~~ (Think this is mostly in place, writing the thing helped a lot here.)
 - ~~Language pass to get some feeling into it?~~ (Not sure this is wise?)
 
+- Another writing pass based on current understanding of the game
 - Do a performance to get a sense of what the feeling of play might actually be
-- Language and interaction pass based on performance
+- Language and interaction pass based on performance as needed
+- Attempt a more formal writing of the system's dynamics (e.g. terrorist spawning, movement, stealth, cover, etc.)

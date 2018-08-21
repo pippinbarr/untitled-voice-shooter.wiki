@@ -191,3 +191,47 @@ An obvious solution to that is that each place has a _canned_ terrorist encounte
 There are still questions about how to do this, and that's something to keep in mind on my next pass at the Twine. How are these instantiations of combat actually going to function given that you need to then maintain state for the terrorist(s) killed in a location, potentially including the idea they might be shot near a specific entrance they came in from? (Need to think, even, about line of sight and the idea that a terrorist can't just be standing there when you approach from a place that has visibility to that next location... they could only be entering? Or is that getting way too involved?)
 
 Anyway, I think this has jumped a long way today with the Twine. Go prototyping, go.
+
+---
+
+# Tuesday, 21 August 2018, 7:31AM
+
+Thoughts while reading through the Twine and also voicing some commands to annyang...
+
+- I wonder if some small amount of realtime-ness could work with some texts/events that are cued on a delay (with some indication of what's happening)... something I've done in Twine before, so could simulate this too. There's an oddity to just standing there with the terrorist, gun leveled, until you do something. On the other hand, adding time pressure may well end up in conflict with voice recognition... hmmm. Probably not worth it really, voice recognition is great much of the time and then suddenly terrible?
+
+- When I was "properly" playing it became apparent that some of the dynamics of the game need to be thought through. If you see a terrorist at the doors at Long Corner and then run down into Pit, then they are pretty obviously going to stick around and/or come and try to kill you. It's deeply unrealistic, I think, if you then run back out and they're just gone.
+
+- Is it worth having a "wait" command? "I wait here for now." that would allow a tick to pass, a terrorist to arrive, etc.? There would be no actual tactical utility I suppose, but it might make sense in terms of how you deal with space?
+
+- Waiting then begs the question of taking cover. But yikes, that's starting to get pretty painful to say the least, because if you can take cover you'd probably want to deal with the idea of probabilities of being hit by a bullet, or advantages of surprise attacks on terrorists who arrive in a scene but don't see you. I don't want to get _too_ lost in the actual dynamics of play, just enough that it feels like there's a game of CS being played, right?
+
+- Should you be able to switch to the knife? If so how does that change your ability to to do things? Maybe there's a terrorist you can find unawares and you have the option of shooting them or knifing them by drawing your knife?
+
+- What specifically am I worrying about with all these quibbles about staying true to the interactive/situational possibilities of CS:GO specifically? How does that interact with what this game is? The concern is that to the extent that this game diverges it'll be possible for a player to a) discount it as not "really" like the thing they play (not game-like enough for instance) and b) simply be bored by it as an experience. But is that a reasonable fear? It's not like a bunch of hard-core CS:GO players are going to play this thing, I'll be lucky if anyone gets past the frustrations of voice recognition? But I suppose there's a bigger argument about what it is about a game like CS:GO that (supposedly) makes the violence okay or less real or something? (But at that level, it _can't_ be that what makes it okay/less real is the complexity of the simulation, can it?)
+
+- Things like "kill or be killed" are a clear rationale for violence. You're in a situation of war/counter-terrorism/whatever and therefore killing is right. People believe this in the real world too of course. It's important to have that as part of this game for that reason - I don't want people to be able to say the violence felt icky (if it does) because there was no way for the terrorists to fight back? I want the depiction of violence itself, detached from situational elements, to be the thing that disturbs. That's the thing we should question ourselves about - why am I enjoying this etc.
+
+- It's quite hard to write all this stuff and not feel prudish, but I'm just wanting questions rather than offering answers here... after all, I've played plenty of CS:GO with bots for instance, and shot plenty of them, and I don't feel disturbed moment to moment, but more later on when I think about how I'm spending my time on violence - the fun of it doesn't feel like enough compensation for my soul or whatever.
+
+- Returning to dynamic elements of playing CS:GO... what are they? I need to play some rounds with bots and pay attention to what elements of the world can actually change. To hazard a (pretty educated) guess:
+  - Sound
+    - Radio chatter from teammates about what is happening
+    - Game announcements (go go go etc.)
+    - Footsteps, gunshots, knife swings, jumping
+  - New static objects (from death)
+    - Corpses
+    - blood
+    - weapons and a bomb
+    - Bullet holes?
+    - (If grenades then scorch marks.)
+  - Agents
+    - People move through the environment and shoot their guns (jumping, sprinting, walking, crouching, shooting, knifing, bomb-planting)
+
+- Pretty sure the environment is completely indestructible in CS:GO maps, so that's not a thing.
+
+- What about a different interfacing approach in which a scene is just a description of the setting, and the spoken options are "I run...", "I shoot..." which, when you say them, give you the options... "I run..." -> "I run down the incline into the intersection.", "I shoot..." -> "I shoot him in the face.". With graceful exits like "I run to a new position in the space." (to stay put) and "I shoot a bullet into a wall." (to not shoot a terrorist, I guess). There's something nice about keeping it that blunt about what it is you can actually do? And it would keep the actual Twine passages much more simple-looking which is appealing. Harder to simulate in Twine because I'd need to create each screen in custom fashion, but "easier" when I'm writing my own code?
+
+- That said, I think there's something more nicely literary and clear about the way it is now? These are all questions, to some extent, of how simulation-y I want to go, versus how Twine-y? I suspect my life is easier with the way it is now. I wonder if I can trim down the descriptive stuff by leaving the description of places you can go to the actual commands? The concern is always that the longer those are the more likely there's a voice-recognition error.
+
+- Staring at the interface I wonder, too, whether it'd be nice/interesting to have it be a continuous page rather than separate displays, with additive text. When you speak an option it highlights, the others disappear, and the next thing appears below with auto scroll. (Should look at [Even Cowgirls Bleed](http://scoutshonour.com/cowgirl/) for UI specifics of this. I just looked at it bit, so I have some of that loaded into memory. In essence: on selecting an action the action disappears, new texts/links fade in, page scrolls as needed. Obviously I would want to remove the action text as that's central to how this works. Also need to think about the fact there are multiple actions here, some of which _should_ vanish when not selected, which creates spacing issues.)
