@@ -296,3 +296,25 @@ He lies motionless on his back, neutralised, head turned to one side.
 - Looking at it, perhaps it's okay? It's less isolated, but it's also more integrated, more like a thing you really did? It won't vanish as soon as it's over?
 
 - Performing the voice commands is weird because it doesn't feel like I'm doing anything. Next up I probably need to make a really specific and hacky prototype of the annyang sequence required to simulate the terrorist encounter. Maybe just the space before it, then the encounter itself, maybe even with some amount of the text effects if they seem easy, but otherwise just literally registering the commands. Because otherwise I'm not going to get a true sense of the feeling (or not) of agency with this system.
+
+---
+
+# Friday, 24 August 2018, 14:20PM
+
+I whipped up my annyang prototype surprisingly quickly, maybe I do know how to program a bit. Not that it's complicated, but I'm always surprised if I get something to work. It's a simple thing that just allows it to register voice commands taking you through the shooting of the terrorist using the same language as the Twine used.
+
+Definitely an experience. Some mild programming problems, but more than anything it's very helpful to actually experience the voice recognition version - it's totally different. I think:
+
+- There's a sizeable risk it turns the game into player versus speech recognition if it isn't pretty seamless, which would be disastrous because it will lead people to feel justifiably aggrieved rather than engaging with the content of the game. At that point it would be better off as a "plain old" Twine. Which isn't the idea!
+
+- Without feedback telling you you've been listened to, it's frustrating because you can't tell what's going wrong. Definitely need some way to indicate it hears you and ideally what it's mishearing if that's possible.
+
+- It definitely feels weird to say the violent stuff, which is a good thing of course.
+
+- A tension arose in trying to reduce the length of voice command texts so that they were less like to go awry. That said one of the longer ones (blood splashing!) registered perfectly every time, so it's maybe more an accent thing?
+
+- Is there something interesting about having to c-a-r-e-f-u-l-l-y e-n-u-n-c-i-a-t-e your violence? It was annoying, but there's something almost interesting about having to _insist_ - saying it multiple times more and more clearly? It jerks you out of the narrative framing, but perhaps that's even desirable? So long as it's not just impossible?
+
+- I guess the next step is polishing up the annyang example a bit and conceivably even showing it to someone else to get a sense of how torturous it might be. Alternate interface stuff really does need serious testing or it'll be horrible.
+
+- Random thought: What if you say "I shoot him in the face" and then the game says "Okay. You shoot him in the face." and "Blood splashes against the wall." > "Yes. Blood splashes against the wall."? That's creepy in a different way - more of a step back to explicitly talking to a UI, so maybe less implication of agency. I maybe like it less.

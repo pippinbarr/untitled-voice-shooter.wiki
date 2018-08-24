@@ -13,9 +13,13 @@
 
 # annyang prototype
 
-- Build a basic project structure with annyang included (and working)
-- Simulate a sequence of voice commands with text responses on screen (in an array or whatever)
-- Test it out and write about it
+- ~~Build a basic project structure with annyang included (and working)~~
+- ~~Simulate a sequence of voice commands with text responses on screen (in an array or whatever)~~
+- ~~Test it out and write about it~~
+
+- Polish the prototype with some nicer looking typography
+- Try adding some "what I heard" feedback (at least when it's wrong)
+- Complete the scene properly with the dead terrorist in the final scene (just fake it)
 
 # Game design
 
