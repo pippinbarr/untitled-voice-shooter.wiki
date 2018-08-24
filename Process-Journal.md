@@ -235,3 +235,64 @@ Thoughts while reading through the Twine and also voicing some commands to annya
 - That said, I think there's something more nicely literary and clear about the way it is now? These are all questions, to some extent, of how simulation-y I want to go, versus how Twine-y? I suspect my life is easier with the way it is now. I wonder if I can trim down the descriptive stuff by leaving the description of places you can go to the actual commands? The concern is always that the longer those are the more likely there's a voice-recognition error.
 
 - Staring at the interface I wonder, too, whether it'd be nice/interesting to have it be a continuous page rather than separate displays, with additive text. When you speak an option it highlights, the others disappear, and the next thing appears below with auto scroll. (Should look at [Even Cowgirls Bleed](http://scoutshonour.com/cowgirl/) for UI specifics of this. I just looked at it bit, so I have some of that loaded into memory. In essence: on selecting an action the action disappears, new texts/links fade in, page scrolls as needed. Obviously I would want to remove the action text as that's central to how this works. Also need to think about the fact there are multiple actions here, some of which _should_ vanish when not selected, which creates spacing issues.)
+
+---
+
+# Friday, 24 August 2018, 7:32AM
+
+I'm going to do the performance play-through now to take more notes.
+
+- Funny how much the Twine-ness of this has taken charge of a lot of design considerations, despite the fact it's "meant to be" chiefly about the idea of voice recognition. I'm finding myself using many Twine-established conventions as a way to handle displaying a hypertext.
+
+- Re-reading the previous entry I'm struck by how many ideas are explicitly noted and then argued against right away and then ultimately dropped from consideration, all in the same breathe. But also others which are more in tension. Makes me wonder if there should be another document somewhere with design ideas are more explicitly noted. They're not yet tasks because they're not decided, but if they stay "just" in this journal there's a good chance I won't see them again and therefore won't remember to think about them? This is an argument for a more formalised description of design I suppose? (Kind of hilarious if I eventually "discovered" design documents. Heh.)
+
+Okay, on with the playthrough...
+
+- Interesting question of how to indicate to the player "what they said". In cases where you don't get a match, how can they figure out what might be going wrong? Do I display their speech in a box at the bottom. If so, what does it do on success? Does the text fly onto the correct one (gross?), does it just go green or whatever? Do the options themselves vanish and the spoken text flies into position? (That might be nice? Can we guarantee they're looking at the options when they speak though? Not really.)
+
+- Possibility of some level of statistical matching? Record what was said and do a diff against the options and allow it if it's pretty close? This would be weird if players were being subversive... "I don't shoot him in the face" matches "I shoot him in the face" say. But it would allow for imprecisions and recognition weirdnesses? That said, annyang seems pretty robust and I have the advantage of not asking theme to _make up_ what to say, only to select with their voice.
+
+- The other "obvious" approach would be progressive highlighting of all options as words come in. That would look pretty sophisticated but I can imagine it would be pretty nightmarish to get right and probably not worth it overall
+
+- Maybe the spoken text can be after a little angle bracket like a text adventure? That would be pretty clean design-wise. It would also allow the options to shrink away and then the angle bracket remains on the speech to indicate things you _said_. I think that's pretty reasonable.
+
+- Maybe progressive fade-ins of paragraphs after issuing a command. Seems like it'll feel good.
+
+- The _silence of the game itself_ maybe feels weird? As I'm sitting here speaking aloud the fact the game responds in complete silence is strange. But maybe that's a good eeriness? There's a bizarre-feeling disjunction between voice and Twine interaction somehow? Should we at least have, say, gunshot sounds? Or does that get kind of gimmicky? Especially if you include knife sounds. Starts to sound too much like a cheesy audiobook? I guess what we have here is a modal mismatch? Voice/audio in, text/visual out. Has an unnatural feeling. For now I'll choose to believe that's advantageous.
+
+- It's very apparent in reading through that all the place descriptions are just sets of exits with perhaps one point of interest? I think it would likely be better to actually describe the location itself (shops, specific shapes, the sky, etc.) and leave exits to the commands?
+
+- I'm realising with the "voice command becomes part of the text" idea that any kind of twine passage reveal thing isn't going to make sense because that stuff affects the inside of the passage (e.g. looking at the terrorist bodies), it would have to be a command at the bottom like "I look at the corpses" followed by a corpse-specific passage, leading to the problem of context - you lose the greater context? But perhaps you don't, perhaps after that it gives you the description, but re-presents all the options for the place and assumes you still know what it looks like?
+
+- The way the Twine works now, when you shoot you end up on a new passage and there's something nice about the abruptness of that, the way it puts the act itself in its own bubble, shut off from the rest of the world. If I'm using the scrolling version it will look very different, each option progressively appearing at the bottom of the full text and therefore less "special" perhaps?
+
+```
+I am at a street corner.
+
+The four bodies of the other counter-terrorist operatives
+are strewn around the area alongside two terrorist corpses.
+Blood spatters the dusty ground and walls and pistols litter
+the area.
+
+There is a sharp incline leading down toward a garage door
+to the south, while the main street extends back to the north.
+A large set of doors, one of them ajar, allow passage through
+a building to the south-west.
+
+A terrorist, bandanas masking his entire face, stands near
+the doors, a pistol levelled at my head.
+
+I aim my gun at the terrorist and pull the trigger.
+
+I fire two quick shots.
+
+Both hit him in the head.
+
+Blood splashes against the wall behind him as he drops to the ground.
+
+He lies motionless on his back, neutralised, head turned to one side.
+```
+
+- Looking at it, perhaps it's okay? It's less isolated, but it's also more integrated, more like a thing you really did? It won't vanish as soon as it's over?
+
+- Performing the voice commands is weird because it doesn't feel like I'm doing anything. Next up I probably need to make a really specific and hacky prototype of the annyang sequence required to simulate the terrorist encounter. Maybe just the space before it, then the encounter itself, maybe even with some amount of the text effects if they seem easy, but otherwise just literally registering the commands. Because otherwise I'm not going to get a true sense of the feeling (or not) of agency with this system.

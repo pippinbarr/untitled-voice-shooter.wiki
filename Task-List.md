@@ -6,8 +6,17 @@
 - ~~Add descriptive expansions to two corpses (T and CT)~~ (Currently just the terrorist corpse)
 - ~~Language pass to figure out agency and "I statements" etc.~~ (Think this is mostly in place, writing the thing helped a lot here.)
 - ~~Language pass to get some feeling into it?~~ (Not sure this is wise?)
+- ~~Another writing pass based on current understanding of the game~~
+- ~~Do a performance to get a sense of what the feeling of play might actually be~~
 
-- Another writing pass based on current understanding of the game
-- Do a performance to get a sense of what the feeling of play might actually be
-- Language and interaction pass based on performance as needed
+- Rewrite scenes based on description of space instead of exits, minimise text.
+
+# annyang prototype
+
+- Build a basic project structure with annyang included (and working)
+- Simulate a sequence of voice commands with text responses on screen (in an array or whatever)
+- Test it out and write about it
+
+# Game design
+
 - Attempt a more formal writing of the system's dynamics (e.g. terrorist spawning, movement, stealth, cover, etc.)
