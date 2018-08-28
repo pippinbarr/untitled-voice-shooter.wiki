@@ -318,3 +318,15 @@ Definitely an experience. Some mild programming problems, but more than anything
 - I guess the next step is polishing up the annyang example a bit and conceivably even showing it to someone else to get a sense of how torturous it might be. Alternate interface stuff really does need serious testing or it'll be horrible.
 
 - Random thought: What if you say "I shoot him in the face" and then the game says "Okay. You shoot him in the face." and "Blood splashes against the wall." > "Yes. Blood splashes against the wall."? That's creepy in a different way - more of a step back to explicitly talking to a UI, so maybe less implication of agency. I maybe like it less.
+
+---
+
+# Tuesday, 28 August 2018, 7:22AM
+
+Just because it's Tuesday morning and I need to write something in my writing hour, I'm going to write a couple of thoughts about what's needed.
+
+- One is that it's probably the right thing to make a vertical slice of the real game at this point. That is, the basic terrorist encounter I'm already working on in the prototype, but expanded to have proper visuals, interface, etc. etc. This is clearly a game I need to test with people if I'm going to have any confidence that the basic mechanics of it actually work. It's an interesting distinction with the stuff I normally make where the interaction itself isn't really in question, just the ideas. This should probably include moving the content of the game into JSON or something along those lines to separate things out a little more carefully and make it vaguely editable. And for now we still just treat the terrorist encounter as part of the "place" you're in, with a serious of deterministic commands and outcomes, rather than a dynamic encounter.
+
+- Two is that I'm a bit scared this project isn't actually going to work. Which is weird because it seemed so very perfect when I've thought about it in the past. But now, yeah, it definitely feels like something that can actually fail as an experiment. Which is good, of course, that's what experiments do, but also saddening.
+
+- Three is that there is no three, I'm just typing.
