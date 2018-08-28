@@ -330,3 +330,25 @@ Just because it's Tuesday morning and I need to write something in my writing ho
 - Two is that I'm a bit scared this project isn't actually going to work. Which is weird because it seemed so very perfect when I've thought about it in the past. But now, yeah, it definitely feels like something that can actually fail as an experiment. Which is good, of course, that's what experiments do, but also saddening.
 
 - Three is that there is no three, I'm just typing.
+
+---
+
+# Tuesday, 28 August 2018, 14:34PM
+
+Spent a little time getting a command testbed working which is not hosted in the `prototypes/annyang_command_test/` subfolder. So at least for now:
+
+https://pippinbarr.github.io/untitled-voice-shooter/prototypes/annyang_command_test/
+
+It's given me a little more hope that the game is feasible. Basically it's stocked with a whole bunch of basic commands that could be in the game, and it highlights them when you say them. I was able to get pretty much everything to highlight the first or second time, and generally speaking it felt like my enunciation made the difference rather than some bullshit speech recognition weirdness, so I definitely felt largely like I was in control.
+
+With that in place I feel more like it's going to be plausible, but it's also clear that the voice commands have to be quite small and simple phrases, they can't afford to be literary and interesting.
+
+And that is, in itself, pretty interesting. A direct interaction between a low level technology (voice recognition via annyang) and high level aesthetics (literary quality of writing in a text-based game). Of course it's "obvious" that they would have to inform one another, but it's easy not to think about it explicitly. You seem to have to be more Hemingway than Proust, say.
+
+That said, I think there's something nice about the voice that the recognition software (kind of) mandates. It encourages bluntness, specificity, factualness, matter-of-factness. And these are ultimately qualities that make sense in the context of this game - I don't want to be accused of (or be guilty of) being too florid or fancy and thus kind of being too suggestive about how the player should feel. This also has a better parallel to the nature of in-game actions... you click, the gun fires, the head is hit, it's pretty impersonal, governed by physics rather than emotion. It's that absense of emotion that's disturbing, so porting it into the text perhaps makes it more visibly absent and thus more problematic?
+
+The next step is to get actual other people to test it out.
+
+There's a double benefit to the test bed thing. Obivously it allows me to engage with the technology itself, but it's also practice writing this kind of phrasing of terrible things. And (third benefit?) it's also a chance to quickly experience saying all the terrible things in a way that has some agency (even if it's just a highlight acknowledging that I said the thing). So it's actually pretty smart all told.
+
+Alright, I think that's what I have to say for now. I'll move on to other things and send out this test thing when the internet eventually returns to my life.

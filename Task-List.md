@@ -16,10 +16,17 @@
 - ~~Build a basic project structure with annyang included (and working)~~
 - ~~Simulate a sequence of voice commands with text responses on screen (in an array or whatever)~~
 - ~~Test it out and write about it~~
+- ~~Polish the prototype with some nicer looking typography~~
+- ~~Try adding some "what I heard" feedback (at least when it's wrong)~~ (This is going to be really hard since the annyang wildcarding thing seems to override more specific commands.)
+- ~~Complete the scene properly with the dead terrorist in the final scene (just fake it)~~
 
-- Polish the prototype with some nicer looking typography
-- Try adding some "what I heard" feedback (at least when it's wrong)
-- Complete the scene properly with the dead terrorist in the final scene (just fake it)
+# annyang command testbed
+
+- ~~Build a simple prototype that lets me (and others) try out a whole bunch of relevant commands~~
+- ~~Try it out~~
+- ~~Reflect on it~~
+- Send it to J+M and Rilla
+- Reflect on tester feedback
 
 # Game design
 
