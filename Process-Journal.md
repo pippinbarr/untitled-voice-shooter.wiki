@@ -352,3 +352,65 @@ The next step is to get actual other people to test it out.
 There's a double benefit to the test bed thing. Obivously it allows me to engage with the technology itself, but it's also practice writing this kind of phrasing of terrible things. And (third benefit?) it's also a chance to quickly experience saying all the terrible things in a way that has some agency (even if it's just a highlight acknowledging that I said the thing). So it's actually pretty smart all told.
 
 Alright, I think that's what I have to say for now. I'll move on to other things and send out this test thing when the internet eventually returns to my life.
+
+---
+
+# Thursday, 30 August 2018, 7:21AM
+
+Jim and Mary tried out the voice command test with the following results:
+
+![](images/j-and-m-commands-1.png)
+
+![](images/j-and-m-commands-2.png)
+
+![](images/j-and-m-commands-3.png)
+
+![](images/j-and-m-commands-4.png)
+
+That is, overall it went extremely well - that's a lot of yellow. Counting it up, you can see that the first session (don't know who it was) got 41 out of 46 to register and the second session got 40 out of 46 to register. 89% and 87% respectively.
+
+The qualitative reporting was that it didn't feel too hard to get the ones that worked to work, usually first go, sometimes with a single repetition. And then I asked them to give up on the non-working ones pretty quickly so it's not _impossible_ they could have got them.
+
+Of course, the percentage correct isn't _that_ significant, because it's really much more tied to the phonetic nature of the phrases in question I imagine. Some phrases involve making sounds that are just harder to hear for the voice recognition, or are easy to hear incorrectly I suppose.
+
+"Spurts", "splatters", and "slumps" all failed in both, which is interesting, sprays failed in one. Some vague suggestion that sibilance is problematic? Which would make some sense? 's' is unvoiced and presumably more difficult to pick up? One of the other failed phrases contains "motionless".
+
+Actually a quick test I can do right now is just to read those phrases into a wildcard and see what it gives me back...
+
+- "He lies motionless" > "You lies motionless", "emotionless", "he lies motionless"
+- "I run north" > when I don't Americanise I get "I want to know", "Arundel", and other weird shit. When I do Americanise it's fine.
+- "He slumps onto the ground" > "Islam song to the ground", "Islam sun to the ground", and with really exact clipped phrasing I can get it
+- "Blood sprays back against the wall" > "back against the wall", "love sprays back against the wall"
+- "Blood spatter the wall behind him" > "what state is the wall behind him", "love Spencer's the wall behind him", "blood spatter that's the wall behind him"
+- "His blood spurts onto the ground" > "his blood Spirits onto the ground", "is blood spots on to the ground", "is blood spurts onto the ground"
+- "His blood sprays onto the ground" > "hits blunt spray some to the ground", "is blood sprays onto the ground", "his blood sprays onto the ground"
+
+So, observations.
+
+- I was often able to get it with very clipped very shaped delivery, often trying Americanised speech, but that won't fly.
+- It looks like leading with an H is tricky, at least for "his" since it was giving "is" a lot, and again for "He" with the "Islam" stuff...
+- "Blood" seemed to be tricky as well, which is problematic for me since blood it pretty important!! It was mostly a problem when it was the first word of a sentence though.
+- The "s*s" words were definitely a problem... "slumps", "sprays", "spatters", "spurts" were all misheard multiple times
+- So part of it seems like unvoiced consonants are really tricky because the thing perhaps can't even hear them and therefore guesses and can guess wrong.
+
+I see that in the annyang API you can fire a "resultNoMatch" function to find out what they said that didn't work, so I'm going to add that in and see what it says...
+
+Well that was helpful and interesting. The "wrongness" is so, so wrong when it's wrong that it's not useful as an indicator to the player at all. e.g.
+
+- "he slumps onto the ground" > he's Lonesome to the ground, he's slopes onto the ground, Hees slumps onto the ground, Hees slopes onto the ground, he's slopes on to the ground
+- "his blood sprays back against the wall" > let's praise back against the wall, let's sprays back against the wall, what sprays back against the wall, let's pray as back against the wall, what's sprays back against the wall
+- "his blood spurts onto the ground" > Pittsburgh sports onto the ground, Pittsburgh sports on to the ground, is blood spots under the ground, his blood spots under the ground, Pittsburgh sports and to the ground
+
+So yeah, that's not really close at all (Pittsburgh) or it's so close (his blood spots) it kind of sucks to know. So I think there are going to be a whole bunch of words that are problems for easy recognition.
+
+This raises the obvious idea that I'll need to write _for_ this very specific technical platform. I'll need to write not just short phrases to minimise confusion, but also phonemes and combinations of phonemes that are more easily recognisable.
+
+This even raises the specter, to me, of how the voice recognition has been _trained_ and whether there are just certain kinds of words and phrases that are harder for it to hear? Could it be bad at hearing violence? Nah, that seems a bit ridiculous - it seems more phonetic than semantic. Wouldn't that be an awesome thing to write about in a paper though? Har har.
+
+Ultimately I think this is a _really interesting_ challenge and relationship between author-technology-player.
+
+I might also need some instructions up front that acknowledge the problems involved in voice recognition and offer some advice, maybe even American accent, certainly the speak slowly and clearly, enunciate each word separately.
+
+Might be necessary and interesting to unlock clickable links if I see "resultNoMatch" too many times in a single sequence. That page then allows them to click their option, and then it resets back to the speech version. If they hit three sets of that (say), then it just completely gives up, apologises to them, and unlocks the whole game as a Twine instead? Or gives them that option at the third failure. So maybe three straight fails on any page = unlock links (with a pop-up).
+
+I think this is definitively progress and I'm much more confident that with some rewriting and can largely generate speech-links that are speakable, and that the fallback should be pretty acceptable. Think I'm finding my way into a reasonable approach to a technology that's naturally a little uncooperative.

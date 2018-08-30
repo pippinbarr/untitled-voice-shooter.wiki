@@ -9,7 +9,7 @@
 - ~~Another writing pass based on current understanding of the game~~
 - ~~Do a performance to get a sense of what the feeling of play might actually be~~
 
-- Rewrite scenes based on description of space instead of exits, minimise text.
+- Rewrite scenes based on minimising text, minimising link length (in conversation with testbed work below in terms of the link texts).
 
 # annyang prototype
 
@@ -25,8 +25,14 @@
 - ~~Build a simple prototype that lets me (and others) try out a whole bunch of relevant commands~~
 - ~~Try it out~~
 - ~~Reflect on it~~
-- Send it to J+M and Rilla
-- Reflect on tester feedback
+- ~~Send it to J+M and Rilla~~
+- ~~Reflect on tester feedback~~
+- ~~Build ability to trace out failed attempts~~
+
+- Turn it into a more thorough testbed where it progressively asks you to try a command three times then turns it into a link after the third fail (stores the interpreted phrases), gives visual feedback when it hears you say something that doesn't work
+- Get it to print out a diagnostic page at the end with stats, failed phrases, etc.
+- Rewrite a series of relevant phrases (related to the world and game) that avoids suspected problem phonemes and words
+- Send it to J+M again
 
 # Game design
 
